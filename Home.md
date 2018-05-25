@@ -1,6 +1,6 @@
 Welcome to the wiki wiki!
 
-* [PKI](PKI)
+* [https://github.com/angebara/wiki/wiki/PKI](PKI)
 * Smartcard
 * NFC
 
