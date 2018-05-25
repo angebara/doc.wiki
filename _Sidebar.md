@@ -1,3 +1,3 @@
 * PKI
-* [https://github.com/angebara/doc/wiki/PKI](SmartCard)
+* [Smarcard](https://github.com/angebara/doc/wiki/Smartcard)
 * NFC
