@@ -1,3 +1,3 @@
-PKI
-SmartCard
-NFC
+* PKI
+* SmartCard
+* NFC
