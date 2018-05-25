@@ -1,6 +1,6 @@
 Welcome to the wiki wiki!
 
-* PKI
+* [PKI](PKI)
 * Smartcard
 * NFC
 
