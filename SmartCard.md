@@ -1,9 +1,8 @@
 SmartCard
 
-
 [OpenSC wiki](https://github.com/OpenSC/OpenSC/wiki/)
 
-Init de Smartcard
+Smartcard Init
 
 Erase (Make sure you understand what you are doing, as these commands will erase your smart card)
 > $ pkcs15-init -E
