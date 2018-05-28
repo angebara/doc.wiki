@@ -29,6 +29,6 @@ Changer les PIN Admin et user (commencer par admin)
 [Générer les clés sur la clé physique](https://www.gnupg.org/howtos/card-howto/en/ch03s03.html)
 
 [Déplacer les clés gpg locales vers la clé physique](https://www.gnupg.org/howtos/card-howto/en/ch05.html)
-
+[Déplacer les clés gpg locales *une par une* vers la clé physique](https://www.gnupg.org/howtos/card-howto/en/ch05s02.html)
 
 
