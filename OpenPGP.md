@@ -6,3 +6,5 @@ matériel :
 
 soft :
 [The GnuPG Smartcard HOWTO](https://www.gnupg.org/howtos/card-howto/en/smartcard-howto.html)
+
+[Gestion des clés : ECC25519](https://www.gniibe.org/memo/software/gpg/keygen-25519.html)
