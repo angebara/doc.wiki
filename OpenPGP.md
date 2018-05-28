@@ -10,7 +10,7 @@ soft :
 [Gestion des clés : ECC25519](https://www.gniibe.org/memo/software/gpg/keygen-25519.html)
 
 > ange@debian:~$ gpg2 --expert --full-gen-key
-gpg (GnuPG) 2.2.5; Copyright (C) 2018 Free Software Foundation, Inc.
+> gpg (GnuPG) 2.2.5; Copyright (C) 2018 Free Software Foundation, Inc.
 This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 
