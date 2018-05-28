@@ -15,11 +15,11 @@ soft :
 
 
 Changer le type de clé par défaut
-> \> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 1 22 ed25519" /bye
+> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 1 22 ed25519" /bye
 
-> \> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 2 18 cv25519" /bye
+> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 2 18 cv25519" /bye
 
-> \> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 3 22 ed25519" /bye
+> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 3 22 ed25519" /bye
 
 
 Changer les PIN Admin et user (commencer par admin)
@@ -38,7 +38,7 @@ Utiliser nos clés :
 
 chiffrer un fichier d'un émetteur vers un destinataire :
 
-> \>gpg -aseu expediteur@exemple.com -r destinataire@exemple.com fichier.txt
+> gpg -aseu expediteur@exemple.com -r destinataire@exemple.com fichier.txt
 
 déchiffrer un fichier :
 > gpg fichier.txt.asc
