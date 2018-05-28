@@ -13,6 +13,12 @@ soft :
 
 > ange@debian9-1:~$
 
+Changer le type de clé par défaut
+>> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 1 22 ed25519" /bye
+>> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 2 18 cv25519" /bye
+>> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 3 22 ed25519" /bye
+
+
 Changer les PIN Admin et user (commencer par admin)
 > gpg --card-edit' -> 'admin' -> 'passwd
 
