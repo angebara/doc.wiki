@@ -13,6 +13,7 @@ soft :
 
 > ange@debian9-1:~$
 
+
 Changer le type de clé par défaut
 > \> gpg-connect-agent "SCD SETATTR KEY-ATTR --force 1 22 ed25519" /bye
 
