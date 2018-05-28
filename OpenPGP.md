@@ -12,3 +12,8 @@ soft :
 > ange@debian9-1:~$ gpg2 --expert --full-gen-key
 
 > ange@debian9-1:~$
+
+Changer les PIN Admin et user (commencer par admin)
+> gpg --card-edit' -> 'admin' -> 'passwd
+
+
