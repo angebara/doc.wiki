@@ -39,3 +39,7 @@ Utiliser nos clés :
 chiffrer un fichier d'un émetteur vers un destinataire :
 
 > \>gpg -aseu expediteur@exemple.com -r destinataire@exemple.com fichier.txt
+
+déchiffrer un fichier :
+> gpg fichier.txt.asc
+
