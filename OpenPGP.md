@@ -33,4 +33,9 @@ Changer les PIN Admin et user (commencer par admin)
 [Déplacer les clés gpg locales **une par une** vers la clé physique **(bon)**](https://www.gnupg.org/howtos/card-howto/en/ch05s02.html)
 
 Utiliser nos clés :
+
 [chiffrer /déchiffrer](https://blog.suumitsu.eu/chiffrerdechiffrer-des-fichiers-avec-gpg/)
+
+chiffrer un fichier d'un émetteur vers un destinataire :
+
+> \>gpg -aseu expediteur@exemple.com -r destinataire@exemple.com fichier.txt
