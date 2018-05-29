@@ -1,4 +1,4 @@
-[GnuPG et authentification SSH](https://linuxfr.org/users/spack/journaux/gnupg-et-authentification-ssh)
+Réf. : [GnuPG et authentification SSH](https://linuxfr.org/users/spack/journaux/gnupg-et-authentification-ssh)
 
 
 [Authentification de serveurs SSH par certificats](https://social.incenp.org/display/6e391d5510554513b7d0f6b384453420)
