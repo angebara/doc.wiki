@@ -1,1 +1,0 @@
-https://linuxfr.org/users/spack/journaux/gnupg-et-authentification-ssh
