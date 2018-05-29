@@ -24,3 +24,6 @@ Côté client, copiez la clef publique de l’autorité de certification (ca.pub
 
 
 Cette seule ligne suffira désormais à authentifier tous les serveurs du domaine example.org dont la clef a été ainsi signée. D’une part, cela rend le fichier ~/.ssh/known_hosts beaucoup plus court (appréciable si vous avez beaucoup de serveurs), et d’autre part, cela permet de renouveler les clefs des serveurs sans craindre de générer de fausses alertes du côté des clients (il suffit de signer la nouvelle clef au même titre que l’ancienne).
+
+Voit aussi :
+[How To Create an SSH CA to Validate Hosts and Clients with Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-create-an-ssh-ca-to-validate-hosts-and-clients-with-ubuntu)
